@@ -1,0 +1,18 @@
+Copilot Session
+
+Context and Suggestions:
+
+- Context clarity
+- Comment specificity
+- Variable naming
+- Code patterns
+
+Compare results for vague vs detailed prompts:
+Vague: //Function name should be detailed.
+Detailed: //Function to calculate compound interest with principal, rate, time, and compounding frequency.
+
+--------------------------------
+
+Generative Commit Messages:
+Best practices: Clear, concise, and consistent commit history.
+Copilot: Aligns with conventional commit standards, e.g., feat:,

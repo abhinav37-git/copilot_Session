@@ -28,12 +28,12 @@ class Program {
         return sb.toString();
     }
 
-    //write a function to create a binary search from a list of integers.
+    // Performs binary search on a sorted array of integers
     public static int binarySearch(int[] arr, int target) {
         int low = 0;
         int high = arr.length - 1;
         while (low <= high) {
-            int mid = (low + high) / 2;
+            int mid = low + (high - low) / 2; // Prevents overflow
             if (arr[mid] == target) {
                 return mid;
             } else if (arr[mid] < target) {
@@ -51,7 +51,7 @@ class Program {
         int right = text.length() - 1;
         while (left < right) {
             if (text.charAt(left) != text.charAt(right)) {
-                return false;
+            return false;
             }
             left++;
             right--;
@@ -59,7 +59,7 @@ class Program {
         return true;
     }
 
-    //Copilot suggestions
+    // Copilot suggestions
 
     //Context clarity
     //COmment specificity
